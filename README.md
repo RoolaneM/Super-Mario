@@ -3,9 +3,9 @@
 Um mini-jogo estilo **Super Mario** feito com **HTML5, CSS3 e JavaScript puro**.  
 Sem frameworks, focado em código simples para estudo de jogos 2D (movimento, pulo, colisões, coleta de moedas e final de fase).
 
-> ⚠️ **Aviso legal:** Mario e elementos relacionados são marcas da Nintendo. Projeto **não oficial** e **sem fins comerciais**, apenas educativo.
+> **Aviso legal:** Mario e elementos relacionados são marcas da Nintendo. Projeto **não oficial** e **sem fins comerciais**, apenas educativo.
 
-## 🎮 Funcionalidades
+## Funcionalidades
 - Movimento lateral com aceleração e pulo
 - Colisões com chão, blocos e obstáculos
 - Coleta de moedas e contagem de pontuação
@@ -13,12 +13,12 @@ Sem frameworks, focado em código simples para estudo de jogos 2D (movimento, pu
 - Bandeira de fim de fase / reinício
 - Áudio opcional (se habilitado nos assets)
 
-## ⌨️ Controles
+## Controles
 - **← / →**: mover
 - **Barra de Espaço**: pular
 - **Enter**: pausar/reiniciar (se implementado)
 
-## 🛠️ Como executar
+##  Como executar
 ### Opção A — Abrir direto
 1. Faça o download/clonagem do repositório.
 2. **Abra o arquivo `index.html`** no navegador (duplo clique).
